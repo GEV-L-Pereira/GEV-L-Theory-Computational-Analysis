@@ -3,54 +3,51 @@
 [![Assista à demonstração](https://img.youtube.com/vi/1V-Re1jjUCA/0.jpg)](https://youtube.com/shorts/1V-Re1jjUCA)
 *Clique acima para ver o resumo executivo da Soberania no YouTube.*
 
-
 # GEV-L Theory: Computational Analysis & Evidence Datalog
 **Author: Fabrício Hermogenes Pereira | ORCID: [0009-0006-8343-6476](https://orcid.org/0009-0006-8343-6476)**
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20264732.svg)](https://doi.org/10.5281/zenodo.20264732)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19906177.svg)](https://doi.org/10.5281/zenodo.19906177)
 
-## 🛡️ Sovereignty Statement & Private Access
-For reasons of technological security, intellectual property protection, and scientific sovereignty, the full source code (**Motor Pereira V43.5 Platinum**) is maintained in a **private and secure environment** optimized for Apple Silicon M2 Pro architecture.
+## 🛡️ Sovereignty Statement & Technical Framework
+The GEV-L Framework v7.8 is a trans-scalar computational engine designed for high-fidelity inference of volatiles and helium-3 distribution within the lunar regolith.
 
-### 🔬 Technical Validation & Accuracy
-The GEV-L methodology is founded on the **Griffith Rupture Criterion** and **Richardson-Lucy Deconvolution**, delivering:
-* **Statistical Confidence**: 99.90% precision in outgassing point detection.
-* **Architecture**: High-performance processing of 70GB+ NASA PDS/LRO datasets.
-* **Transversal Validation**: Integrated analysis of Tectonic Stress + Lithostatic Rupture + Mineralogical Signature (The Triangle of Truth).
+### 🔬 Technical Validation & Architecture
+The GEV-L methodology integrates **Gaussian Process Regression (GPR)** with a **Matern Kernel ($\nu = 1.5$)**, delivering:
+* **I/O Architecture**: High-performance processing of LRO (LOLA/LROC) telemetry.
+* **Stochastic Validation**: GroupKFold Cross-Validation and Monte Carlo uncertainty mapping.
+* **Scientific Rigor**: Architecture documented in [TECHNICAL_IO.md](TECHNICAL_IO.md).
 
 ## 📊 Indexed Scientific Evidence
 This repository contains validated results and geophysical mapping evidence:
 * **GEV-L Unified Global Map**: Georeferenced zones of endogenous exhalation.
-* **Total Ray Geophysical Profile**: Visual representation of surface flux and stress intensity.
-* **Sovereignty Nodes**: Precise coordinates (X, Y) cataloged for independent scientific observation.
+* **Predictive Raster Output**: Spatial probability matrices (e.g., `GEVL_Transescalar_Raster.csv`) identifying micro-scale volatile "hotspots".
 
 ## 🏛️ Institutional Protocols (MCTI & AEB)
 The GEV-L Theory and its computational results are under official communication with Brazilian federal authorities:
 * **MCTI (Ministry of Science, Technology, and Innovation)**: Protocol **01217.002899/2026-70**.
 * **AEB (Brazilian Space Agency)**: Protocol **01217.003097/2026-87**.
+* **INPE (National Institute for Space Research)**: Process SEI **01340.003817/2026-99**.
 
-### 🧪 Peer Review Protocol
-For academic reviewers and institutional researchers (UFBA, SENAI CIMATEC, etc.):
-* Access to specific code modules may be requested for auditing purposes.
-* Process requires institutional identification and a signed **Non-Disclosure Agreement (NDA)**.
+### 🧪 Peer Review & Audit Protocol
+For academic reviewers and institutional researchers (UFU, UFC, CNPEM/Sirius, etc.):
+* The framework is available for cross-validation and auditing purposes.
+* Reviewers may request access to specific source modules via institutional credentials.
 
 ### 🔑 How to Request Access / Como Solicitar Acesso
 
-**[EN]** Access to the private repository (**GEVL-Motor-Core-Platinum**) is strictly controlled and reserved for institutional partners, government agencies, and peer reviewers. To request access for technical auditing:
-1. **Official Contact**: Send an email to the author with your institutional credentials.
-2. **Security Protocol**: Access is granted only after the signature of a **Non-Disclosure Agreement (NDA)**.
-3. **Audit Scope**: Reviewers will have access to the Python source code, the official signed thesis, and raw datasets.
+**[EN]** Access to the core computational engine is strictly controlled and reserved for institutional partners, government agencies, and peer reviewers. To request technical auditing access:
+1. **Official Contact**: Send an email with your institutional credentials.
+2. **Security Protocol**: Access is granted upon established institutional verification.
+3. **Audit Scope**: Reviewers will have access to the source code, official documentation, and raw datasets.
 
-**[PT-BR]** O acesso ao repositório privado (**GEVL-Motor-Core-Platinum**) é estritamente controlado e reservado a parceiros institucionais, órgãos governamentais e revisores. Para solicitar acesso para auditoria técnica:
-1. **Contato Oficial**: Envie um e-mail ao autor com suas credenciais institucionais.
-2. **Protocolo de Segurança**: O acesso é liberado apenas após a assinatura do **Acordo de Confidencialidade (NDA)**.
-3. **Escopo de Auditoria**: Os revisores terão acesso ao código-fonte Python, à tese oficial assinada e aos conjuntos de dados brutos.
+**[PT-BR]** O acesso ao motor computacional é estritamente controlado e reservado a parceiros institucionais, órgãos governamentais e revisores. Para solicitar acesso para auditoria técnica:
+1. **Contato Oficial**: Envie um e-mail com suas credenciais institucionais.
+2. **Protocolo de Segurança**: O acesso é liberado mediante verificação institucional.
+3. **Escopo de Auditoria**: Os revisores terão acesso ao código-fonte, documentação oficial e conjuntos de dados brutos.
 
 ---
 
 ## 🔗 Official Links
 * **Website**: [Endogenous Volatile Genesis - GEV-L](https://sites.google.com/view/teoria-gev-l-pereira/)
-* **Scientific Archive (Current Version)**: [Zenodo Record 20264732](https://zenodo.org/records/20264732)
-* **Scientific Archive (Previous Version)**: [Zenodo Record 19906177](https://zenodo.org/records/19906177)
-
----
-**© 2026 Fabrício Hermogenes Pereira. All Rights Reserved.**
+* **Scientific Archive (Current Version)**: [Zenodo Record 19906177](https://zenodo.org/records/19906177)
+* **Technical Documentation**: [TECHNICAL_IO.md](TECHNICAL_IO.md)
+* **Channeled via ICP-Brasil (Gov.br) | All Rights Reserved © 2026**
