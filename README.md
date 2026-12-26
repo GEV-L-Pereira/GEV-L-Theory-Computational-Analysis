@@ -6,7 +6,7 @@
 # GEV-L Theory: Computational Analysis & Evidence Datalog
 **Author: Fabrício Hermogenes Pereira | ORCID: [0009-0006-8343-6476](https://orcid.org/0009-0006-8343-6476)**  
 **Status:** 🟢 *Open for Technical Review & Cross-Validation* | **Last Update:** December 22, 2026  
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.2008891.svg)](https://doi.org/10.5281/zenodo.2008891)
+**[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.2008891.svg)](https://doi.org/10.5281/zenodo.2008891)**
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19906177.svg)](https://doi.org/10.5281/zenodo.19906177)
 
 ## 🛡️ Sovereignty Statement & Technical Framework
