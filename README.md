@@ -5,52 +5,42 @@
 
 # GEV-L Theory: Computational Analysis & Evidence Datalog
 **Author: Fabrício Hermogenes Pereira | ORCID: [0009-0006-8343-6476](https://orcid.org/0009-0006-8343-6476)**  
-**Status:** 🟢 *Open for Technical Review & Cross-Validation* | **Last Update:** May 31, 2026  
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19906177.svg)](https://doi.org/10.5281/zenodo.19906177)
+**Status:** 🟢 *Open for Technical Review & Cross-Validation* | **Last Update:** December 22, 2026  
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.2008891.svg)](https://doi.org/10.5281/zenodo.2008891)
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19906177.svg)](https://doi.org/10.5281/zenodo.19906177)
 
 ## 🛡️ Sovereignty Statement & Technical Framework
-The GEV-L Framework v7.8 is a trans-scalar computational engine designed for high-fidelity inference of volatiles and helium-3 distribution within the lunar regolith. 
+The GEV-L Framework is a trans-scalar computational engine designed for high-fidelity inference of volatiles and helium-3 distribution within the lunar regolith. 
 
 **Industrial Application:** The GEV-L framework provides a validated methodology for reducing exploration uncertainty in high-noise geophysical environments, applicable to both planetary and terrestrial subsurface characterization, offering superior precision compared to classical geostatistical models.
 
 ### 🔬 Technical Validation & Architecture
 The GEV-L methodology integrates **Gaussian Process Regression (GPR)** with a **Matern Kernel ($\nu = 1.5$)**, delivering:
-* **I/O Architecture**: High-performance processing of LRO (LOLA/LROC) telemetry.
+* **I/O Architecture**: High-performance processing of LRO (LOLA/LROC/Diviner) telemetry.
 * **Stochastic Validation**: GroupKFold Cross-Validation and Monte Carlo uncertainty mapping.
 * **Scientific Rigor**: Architecture documented in [TECHNICAL_IO.md](TECHNICAL_IO.md).
 
 ## 📊 Indexed Scientific Evidence
 This repository contains validated results and geophysical mapping evidence:
+* **Latest Archived Dataset (`v8.2.4-HD`)**: Lunar South Pole Diviner (`0.1°`) geophysical matrix, ranking of 1,318 cold clusters (`p25`), HD composite panel (`GEVL_Painel_Unificado_Real_Diviner_HD.png`), `Matriz_Termica_Real_Diviner_HD.csv`, `Ranking_Clusters_Frios_Polar_Sul_p25.csv`, `SHA256SUMS.txt`, and `README.md` (CC BY 4.0).
 * **GEV-L Unified Global Map**: Georeferenced zones of endogenous exhalation.
 * **Predictive Raster Output**: Spatial probability matrices (e.g., `GEVL_Transescalar_Raster.csv`) identifying micro-scale volatile "hotspots".
 
-## 🏛️ Institutional Protocols (MCTI & AEB)
-The GEV-L Theory and its computational results are under official communication with Brazilian federal authorities, ensuring full institutional traceability:
-* **MCTI (Ministry of Science, Technology, and Innovation)**: Protocol **01217.002899/2026-70**.
-* **AEB (Brazilian Space Agency)**: Protocol **01217.003097/2026-87**.
-* **INPE (National Institute for Space Research)**: Process SEI **01340.003817/2026-99**.
+### 📚 Citation (Zenodo Dataset `v8.2.4-HD`)
+* **Version DOI (`v8.2.4-HD`)**: [10.5281/zenodo.2008891](https://doi.org/10.5281/zenodo.2008891)
+* **Concept DOI (All Versions)**: [10.5281/zenodo.19906177](https://doi.org/10.5281/zenodo.19906177)
 
-### 🧪 Peer Review & Audit Protocol
-For academic reviewers and institutional researchers (UFU, UFC, CNPEM/Sirius, etc.):
-* The framework is available for cross-validation and auditing purposes.
-* Reviewers may request access to specific source modules via institutional credentials.
+**APA:**
+> Pereira, F. H. (2026). *GEV-L / Motor Pereira — Lunar South Pole Diviner (0.1°): Geophysical Matrix and Cold Cluster Ranking (p25)* (Version v8.2.4-HD) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.2008891
 
-### 🔑 How to Request Access / Como Solicitar Acesso
-**[EN]** Access to the core computational engine is strictly controlled and reserved for institutional partners, government agencies, and peer reviewers. To request technical auditing access:
-1. **Official Contact**: Send an email with your institutional credentials.
-2. **Security Protocol**: Access is granted upon established institutional verification.
-3. **Audit Scope**: Reviewers will have access to the source code, official documentation, and raw datasets.
-
-**[PT-BR]** O acesso ao motor computacional é estritamente controlado e reservado a parceiros institucionais, órgãos governamentais e revisores. Para solicitar acesso para auditoria técnica:
-1. **Contato Oficial**: Envie um e-mail com suas credenciais institucionais.
-2. **Protocolo de Segurança**: O acesso é liberado mediante verificação institucional.
-3. **Escopo de Auditoria**: Os revisores terão acesso ao código-fonte, documentação oficial e conjuntos de dados brutos.
-
----
-
-## 🔗 Official Links & Contact
-* **Technical Inquiry**: [Seu E-mail Profissional Aqui]
-* **Website**: [Endogenous Volatile Genesis - GEV-L](https://sites.google.com/view/teoria-gev-l-pereira/)
-* **Scientific Archive (Current Version)**: [Zenodo Record 19906177](https://zenodo.org/records/19906177)
-* **Technical Documentation**: [TECHNICAL_IO.md](TECHNICAL_IO.md)
-* **Channeled via ICP-Brasil (Gov.br) | All Rights Reserved © 2026**
+```bibtex
+@dataset{pereira_2026_2008891,
+  author    = {Pereira, Fabrício Hermógenes},
+  title     = {GEV-L / Motor Pereira — Lunar South Pole Diviner (0.1°): Geophysical Matrix and Cold Cluster Ranking (p25)},
+  month     = dec,
+  year      = 2026,
+  publisher = {Zenodo},
+  version   = {v8.2.4-HD},
+  doi       = {10.5281/zenodo.2008891},
+  url       = {[https://doi.org/10.5281/zenodo.2008891](https://doi.org/10.5281/zenodo.2008891)}
+}
